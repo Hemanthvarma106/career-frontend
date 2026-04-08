@@ -1,23 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import Home from "./components/Home";
+import Quiz from "./components/Quiz";
+import Result from "./components/Result";
 
 function App() {
+  const [screen, setScreen] = useState("home");
+  const [scores, setScores] = useState(null);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      {screen === "home" && <Home startQuiz={() => setScreen("quiz")} />}
+      {screen === "quiz" && <Quiz setResult={(res) => {
+        setScores(res);
+        setScreen("result");
+      }} />}
+      {screen === "result" && <Result scores={scores} />}
     </div>
   );
 }

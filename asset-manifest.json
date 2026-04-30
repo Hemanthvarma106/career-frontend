@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/career-tool/static/css/main.3479f8cc.css",
+    "main.js": "/career-tool/static/js/main.61888484.js",
+    "static/js/453.e2d9b9bb.chunk.js": "/career-tool/static/js/453.e2d9b9bb.chunk.js",
+    "index.html": "/career-tool/index.html",
+    "main.3479f8cc.css.map": "/career-tool/static/css/main.3479f8cc.css.map",
+    "main.61888484.js.map": "/career-tool/static/js/main.61888484.js.map",
+    "453.e2d9b9bb.chunk.js.map": "/career-tool/static/js/453.e2d9b9bb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3479f8cc.css",
+    "static/js/main.61888484.js"
+  ]
+}
